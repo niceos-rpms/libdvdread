@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libdvdread",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "6.1.3-1",
+        "old": "6.1.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libdvdread",
+        "old": "libdvdread"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "6.1.3",
+        "old": "6.1.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libdvdread-6.1.3.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc",
+      "exists_in_core": true,
+      "new_sha256": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc",
+      "old_lock_sha256": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc"
+    },
+    "spec_file": "libdvdread.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libdvdread",
+  "run_id": "20260427T175349Z"
+}

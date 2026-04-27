@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libdvdread:libdvdread:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gnupg2",
+      "make",
+      "pkgconfig"
+    ],
+    "Provides": [
+      "bundled(md5-gcc)"
+    ],
+    "Requires": [
+      "libdvdread(x86-64) = 6.1.3-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libdvdread@6.1.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "925d0dbe392353ec2d4f735f9ba72a269f445dfe636dd262544e6eb1f09be86c",
+  "metadata_format": 2,
+  "package_dir": "libdvdread",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libdvdread.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libdvdread-6.1.3.tar.bz2",
+        "gost12": "75b80bbe71834e3096e0cef9c92a564c47ab529886a3de980f6acbc03de73a96",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libdvdread-6.1.3.tar.bz2",
+        "remote_url": "https://download.videolan.org/pub/videolan/libdvdread/6.1.3/libdvdread-6.1.3.tar.bz2",
+        "sha256": "ce35454997a208cbe50e91232f0e73fb1ac3471965813a13b8730a8f18a15369",
+        "size": 395439,
+        "token": "https://download.videolan.org/pub/videolan/libdvdread/6.1.3/libdvdread-6.1.3.tar.bz2",
+        "wanted": "libdvdread-6.1.3.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.1.3-1",
+    "gost12": "fc801adcc6ac43446a7b3c8581a89fd165c56aea03ad4b11ab682ef87cc0cc31",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "libdvdread",
+    "preprocessed_sha256": "3ed999944b20ffdf36b1a93a6989d03ee850927d40173500a0baa029623db59b",
+    "release": "1",
+    "sha256": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc",
+    "summary": "Library for reading DVD-Video discs (based on Ogle code)",
+    "url": "https://www.videolan.org/developers/libdvdnav.html",
+    "version": "6.1.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.videolan.org",
+      "www.videolan.org"
+    ]
+  }
+}

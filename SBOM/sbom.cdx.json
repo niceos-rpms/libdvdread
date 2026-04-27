@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.videolan.org/developers/libdvdnav.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "libdvdread",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdvdread"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "925d0dbe392353ec2d4f735f9ba72a269f445dfe636dd262544e6eb1f09be86c"
+        }
+      ],
+      "purl": "pkg:rpm/libdvdread@6.1.3-1",
+      "type": "library",
+      "version": "6.1.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce35454997a208cbe50e91232f0e73fb1ac3471965813a13b8730a8f18a15369"
+        }
+      ],
+      "name": "libdvdread-6.1.3.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.videolan.org/pub/videolan/libdvdread/6.1.3/libdvdread-6.1.3.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libdvdread-6.1.3.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.videolan.org/developers/libdvdnav.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "libdvdread",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdvdread"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0e7cdc8f19691ff6c17fe0d47e6a0e5c426d29104cd6d7be17234ea121ce17cc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "925d0dbe392353ec2d4f735f9ba72a269f445dfe636dd262544e6eb1f09be86c"
+        }
+      ],
+      "purl": "pkg:rpm/libdvdread@6.1.3-1",
+      "type": "library",
+      "version": "6.1.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
